@@ -1,25 +1,13 @@
 <div align="center">
 
-<a href="https://git.io">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+[![Typing SVG](https://demolab.com)](https://git.io)
 
-<p>
-  <b>B.E. Computer Science & Engineering (2027 Batch) · Hyderabad, India</b><br/>
-  <i>Turning complex business requirements into secure, containerized, production-ready backend systems.</i>
-</p>
+**B.E. Computer Science & Engineering (2027 Batch) · Hyderabad, India**  
+*Turning complex business requirements into secure, containerized, production-ready backend systems.*
 
-<p>
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com">
-    <img src="https://shields.io" alt="LeetCode" />
-  </a>
-  <a href="mailto:mohammedabdulr373@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-</p>
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![LeetCode](https://shields.io)](https://leetcode.com)
+[![Email](https://shields.io)](mailto:mohammedabdulr373@gmail.com)
 
 </div>
 
@@ -90,35 +78,29 @@
 
 ### 🛠️ Production Stack & Tooling
 
-**Core Backend & Security**
-<p>
-  <img src="https://shields.io" alt="Java" />
-  <img src="https://shields.io" alt="Spring Boot" />
-  <img src="https://shields.io" alt="Spring Security" />
-  <img src="https://shields.io" alt="Spring Cloud" />
-  <img src="https://shields.io" alt="Hibernate" />
-  <img src="https://shields.io" alt="JWT" />
-</p>
+**Core Backend & Security**  
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![Spring Security](https://shields.io)
+![Spring Cloud](https://shields.io)
+![Hibernate](https://shields.io)
+![JWT](https://shields.io)
 
-**Data, Containers & Developer Tools**
-<p>
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Docker" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="Postman" />
-  <img src="https://shields.io" alt="Maven" />
-  <img src="https://shields.io" alt="IntelliJ" />
-</p>
+**Data, Containers & Developer Tools**  
+![MySQL](https://shields.io)
+![Docker](https://shields.io)
+![Git](https://shields.io)
+![Postman](https://shields.io)
+![Maven](https://shields.io)
+![IntelliJ](https://shields.io)
 
-**Frontend, AI & Scripting**
-<p>
-  <img src="https://shields.io" alt="React" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="Gemini AI" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-</p>
+**Frontend, AI & Scripting**  
+![React](https://shields.io)
+![JavaScript](https://shields.io)
+![Python](https://shields.io)
+![Gemini AI](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
 
 ---
 
@@ -144,9 +126,9 @@ next_engineering_milestones:
 ### 📊 Algorithmic Problem Solving & Code Breakdown
 
 <div align="center">
-  <a href="https://leetcode.com">
-    <img src="https://jacoblin.cool" alt="LeetCode Stats" />
-  </a>
-  <br/><br/>
-  <img height="165em" src="https://vercel.app" alt="Top Languages" />
+
+[![LeetCode Stats](https://jacoblin.cool)](https://leetcode.com)
+
+![Top Languages](https://vercel.app)
+
 </div>
